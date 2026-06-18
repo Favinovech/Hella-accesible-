@@ -1,0 +1,2 @@
+C:/Users/Favinovech/Downloads/huella_sonora_DEFINITIVO/huella_sonora/android/app/.cxx/debug/6a3e6f5q/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/Favinovech/Downloads/huella_sonora_DEFINITIVO/huella_sonora/android/app/.cxx/debug/6a3e6f5q/x86_64/CMakeFiles/rebuild_cache.dir

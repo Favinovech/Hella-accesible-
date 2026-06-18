@@ -1,0 +1,39 @@
+name: huella_sonora
+description: Huella Sonora — turismo accesible por audio para personas con discapacidad visual.
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.2.0
+  audioplayers: ^6.0.0
+  flutter_blue_plus: ^1.33.0    # BLE iBeacon — reemplaza flutter_beacon (incompatible con AGP>=8.6)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/machu_picchu/
+    - assets/audio/chavin_de_huantar/
+    - assets/audio/chan_chan/
+    - assets/audio/caral/
+    - assets/audio/kuelap/
+    - assets/audio/choquequirao/
+    - assets/audio/mali/
+    - assets/audio/museo_larco/
+    - assets/audio/tumbas_reales_sipan/
+    - assets/audio/museo_nacion/
+    - assets/audio/museo_santuarios_andinos/
+    - assets/audio/sacsayhuaman/
+    - assets/images/machu_picchu/

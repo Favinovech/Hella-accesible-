@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "C:\\Users\\Favinovech\\Documents\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\scripts\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\Favinovech\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\Favinovech\\Downloads\\huella_sonora_DEFINITIVO\\huella_sonora\\android\\app\\.cxx\\debug\\k66xt6hr\\armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\Favinovech\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\Favinovech\\Downloads\\huella_sonora_DEFINITIVO\\huella_sonora\\android\\app\\.cxx\\debug\\k66xt6hr\\armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}
